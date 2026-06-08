@@ -1,0 +1,38 @@
+@media (min-width: 768px) {}
+
+@media (max-width: 1000px) {
+    body{
+        font-size: 70% !important;
+         background-color: #fff8ec !important;
+
+    }
+    .container {
+        margin: auto !important;
+       
+        max-width: 100% !important;
+        margin-bottom: 50px !important;
+         background-color: #fff8ec !important;
+    }
+
+    .col-lg-5.col-md-12 {
+        border-top-right-radius: 15px !important;
+        border-top-left-radius: 15px !important;
+        border-bottom-right-radius: 0 !important;
+        border-bottom-left-radius: 0 !important;
+
+    }
+
+    .col-lg-7.col-md-12 {
+        border-bottom-right-radius: 15px!important;
+        border-bottom-left-radius: 15px!important;
+        border-top-right-radius: 0!important;
+        border-top-left-radius: 0!important;
+
+    }
+
+    .h-main {
+        height: fit-content !important;
+        overflow-y: hidden !important;
+    }
+
+}
